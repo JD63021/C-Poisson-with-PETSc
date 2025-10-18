@@ -208,7 +208,7 @@ The reported (L^2) matches MATLAB to within roundoff.
 
 ## License
 
-MIT (or your preferred license).
+MIT
 
 ---
 
